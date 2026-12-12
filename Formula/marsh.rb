@@ -5,8 +5,8 @@
 class Marsh < Formula
   desc "Bash-compatible shell whose agents and tools run in sandboxed containers"
   homepage "https://runmar.sh"
-  url "https://github.com/mcavage/marsh/releases/download/v0.4.4/marsh-0.4.4-darwin-arm64.tar.gz"
-  sha256 "b1abb7ecdfe303a1b9f6195db91a25357777eb882244e16b7d9c36e68ba20e3c"
+  url "https://github.com/mcavage/marsh/releases/download/v0.4.5/marsh-0.4.5-darwin-arm64.tar.gz"
+  sha256 "579628ba2c81e01d7a1548a19a5976c46a1c0f21b65a95a28366a933a4d2683f"
   license "Apache-2.0"
 
   conflicts_with "marsh-nightly", because: "both install marsh, msh, marshd and marsh-mcp"
