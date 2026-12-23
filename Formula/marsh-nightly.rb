@@ -5,9 +5,9 @@
 class MarshNightly < Formula
   desc "Bash-compatible shell whose agents and tools run in sandboxed containers (nightly build)"
   homepage "https://runmar.sh"
-  url "https://github.com/mcavage/marsh/releases/download/v0.4.9-nightly.20261220065933.g20d9e3b/marsh-0.4.9-nightly.20261220065933.g20d9e3b-darwin-arm64.tar.gz"
-  version "0.4.9-nightly.20261220065933.g20d9e3b"
-  sha256 "80c76d40403720e54f53cb9ee31cfda1adb6e4e72bb6dab3bf03b9a755664259"
+  url "https://github.com/mcavage/marsh/releases/download/v0.4.9-nightly.20261223104209.g5eb7de4/marsh-0.4.9-nightly.20261223104209.g5eb7de4-darwin-arm64.tar.gz"
+  version "0.4.9-nightly.20261223104209.g5eb7de4"
+  sha256 "77335fd93be3bb53e6fba00b05c1f676806a18869b6f59cc7215e0748268ecf6"
   license "Apache-2.0"
 
   conflicts_with "marsh", because: "both install marsh, msh, marshd and marsh-mcp"
